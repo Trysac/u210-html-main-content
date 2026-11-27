@@ -15,8 +15,10 @@ Extract the main content of an HTML page as clean text blocks: drop navigation, 
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-html-main-content
+pip install "git+https://github.com/Trysac/u210-html-main-content"
 ```
 
 Requires Python >= 3.10. The import name is `html_main_content`.
